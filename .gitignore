@@ -1,0 +1,16 @@
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env*.local
+
+# Go
+backend/server
+backend/*.exe
+backend/*.exe.manifest
+backend/*.dll
+
+# OS generated files
+.DS_Store
+Thumbs.db
